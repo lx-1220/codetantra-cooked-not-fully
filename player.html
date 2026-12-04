@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victim Audio — CodeTantra</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    background: radial-gradient(1200px 600px at 50% -10%, #1c2331 0%, #0d1117 60%);
+    font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif;
+    color: #e6edf3; padding: 24px;
+  }
+  .card {
+    width: min(620px, 100%);
+    background: #161b22; border: 1px solid #30363d; border-radius: 14px;
+    padding: 26px 26px 22px; box-shadow: 0 18px 50px rgba(0,0,0,.55);
+  }
+  h1 { font-size: 19px; margin: 0 0 4px; letter-spacing: .2px; }
+  .sub { color: #8b949e; font-size: 13px; margin: 0 0 20px; }
+  .badge {
+    display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px;
+    background: #1f6feb22; color: #58a6ff; border: 1px solid #1f6feb55; margin-left: 8px;
+    vertical-align: 2px;
+  }
+  audio { width: 100%; margin: 6px 0 16px; }
+  .row { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+  .row label { font-size: 12px; color: #8b949e; min-width: 52px; }
+  input[type=range] { flex: 1; accent-color: #58a6ff; height: 22px; }
+  .time { font-variant-numeric: tabular-nums; font-size: 13px; color: #c9d1d9; }
+  .btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 6px; }
+  button {
+    background: #21262d; color: #e6edf3; border: 1px solid #30363d; border-radius: 8px;
+    padding: 8px 14px; font-size: 13px; cursor: pointer; transition: .15s;
+  }
+  button:hover { background: #30363d; border-color: #8b949e; }
+  a { color: #58a6ff; text-decoration: none; font-size: 12px; }
+  a:hover { text-decoration: underline; }
+  .foot { margin-top: 18px; padding-top: 14px; border-top: 1px solid #21262d; display: flex;
+          justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <h1>The victim audio <span class="badge">Hindi · 1:58</span></h1>
+    <p class="sub">Recorded live in the exam hall — ERCT / CodeTantra SEA post-mortem.</p>
+
+    <audio id="player" controls preload="metadata" src="assets/victam_of_university.mp3">
+      Your browser does not support the audio element.
+      <a href="assets/victam_of_university.mp3">Download the MP3</a>.
+    </audio>
+
+    <div class="row">
+      <label for="seek">Seek</label>
+      <input id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek">
+      <span class="time"><span id="cur">0:00</span> / <span id="dur">0:00</span></span>
+    </div>
+
+    <div class="row">
+      <label for="vol">Volume</label>
+      <input id="vol" type="range" min="0" max="1" step="0.01" value="1" aria-label="Volume">
+      <span class="time" id="volpct">100%</span>
+    </div>
+
+    <div class="btns">
+      <button id="rw">« 10s</button>
+      <button id="toggle">Play / Pause</button>
+      <button id="ff">10s »</button>
+      <button id="rate">Speed 1×</button>
+      <button id="mute">Mute</button>
+    </div>
+
+    <div class="foot">
+      <a href="README.md">← Back to the writeup</a>
+      <a href="assets/victam_of_university.mp3" download>Download MP3 (928 KB)</a>
+    </div>
+  </main>
+
+<script>
+  const a = document.getElementById('player');
+  const seek = document.getElementById('seek');
+  const vol = document.getElementById('vol');
+  const cur = document.getElementById('cur');
+  const dur = document.getElementById('dur');
+  const volpct = document.getElementById('volpct');
+  const rateBtn = document.getElementById('rate');
+  const speeds = [1, 1.25, 1.5, 2, 0.75];
+
+  const fmt = s => {
+    if (!isFinite(s)) return '0:00';
+    const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+    return m + ':' + String(sec).padStart(2, '0');
+  };
+
+  a.addEventListener('loadedmetadata', () => { dur.textContent = fmt(a.duration); });
+  a.addEventListener('timeupdate', () => {
+    cur.textContent = fmt(a.currentTime);
+    if (a.duration) seek.value = (a.currentTime / a.duration) * 100;
+  });
+  seek.addEventListener('input', () => {
+    if (a.duration) a.currentTime = (seek.value / 100) * a.duration;
+  });
+  vol.addEventListener('input', () => {
+    a.volume = parseFloat(vol.value);
+    a.muted = a.volume === 0;
+    volpct.textContent = Math.round(a.volume * 100) + '%';
+  });
+  document.getElementById('toggle').onclick = () => a.paused ? a.play() : a.pause();
+  document.getElementById('rw').onclick = () => a.currentTime = Math.max(0, a.currentTime - 10);
+  document.getElementById('ff').onclick = () => a.currentTime = Math.min(a.duration || 0, a.currentTime + 10);
+  document.getElementById('mute').onclick = () => {
+    a.muted = !a.muted;
+    document.getElementById('mute').textContent = a.muted ? 'Unmute' : 'Mute';
+  };
+  let si = 0;
+  rateBtn.onclick = () => {
+    si = (si + 1) % speeds.length;
+    a.playbackRate = speeds[si];
+    rateBtn.textContent = 'Speed ' + speeds[si] + '×';
+  };
+</script>
+</body>
+</html>

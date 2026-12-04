@@ -1,0 +1,99 @@
+
+[SHIM] globalShortcut patched
+[SHIM] before-input-event patched
+[SHIM] renderer injection armed
+[SHIM] child_process patched
+[SHIM] shim loaded
+19:12:10.034 (elv)           > C-P: D:\hermes\workspace\test2\program_experiment\codetantra-sea\CodeTantra-SEA.exe
+19:12:10.046 (version)             > appVersion: 5.1.2, arch: x64
+19:12:10.046 (main)                > App settings: {"allowScreenCapture":false,"allowAccessToOtherApps":false,"isWrittenExam":false,"pwd":false,"kioskMode":false}
+19:12:10.047 (protocol)            > initializeProto
+19:12:10.047 (protocol)            > setDefaultProtocolClient: true
+19:12:10.149 (bft)                 > bft:set: { allowBrowserFeatures: true }
+19:12:10.166 (dmh)                 > sdmrh
+19:12:10.171 (dmh)                 > dmrh setup complete
+19:12:10.171 (dl)                  > dl.setup
+19:12:10.175 (a11y)                > rassrt ssecca
+19:12:10.175 (main)                > ecange - ssecca
+19:12:10.175 (a11y)                > a11y changed: false
+19:12:10.179 (main)                > app.on.ready
+19:12:10.221 (jump-list)           > jump list registered
+19:12:10.221 (main)                > ISV
+19:12:10.221 (security-validator)  > ISV 1
+19:12:10.222 (security-validator)  > FDTD.start
+19:12:10.223 (protocol)            > setProtoWinLin.first.on-launch
+19:12:10.224 (protocol)            > ["D:\\hermes\\workspace\\test2\\program_experiment\\codetantra-sea\\CodeTantra-SEA.exe"]
+19:12:10.224 (window)              > createWindow.onDeeplink: url==
+19:12:10.229 (is-adm)              > err - suil
+19:12:10.229 (is-adm)              > sid
+19:12:10.514 (security-validator)  > FDTD(1)
+19:12:10.526 (security-validator)  > DEC 1
+19:12:10.527 (security-validator)  > BVM 1
+19:12:10.527 (security-validator)  > ISV vlm - 1
+19:12:10.527 (security-validator)  > SCV 1
+19:12:10.672 (window)              > createWindow
+19:12:10.672 (splash)              > createSplash
+19:12:10.703 (events)              > deRegisterAndRegister.mw.der
+19:12:10.704 (events)              > deRegisterAndRegister.mw.r
+19:12:10.711 (toolbar)             > createToolBar
+19:12:10.713 (toolbar)             > createToolBar.load
+19:12:10.714 (toolbar)             > win32.resize
+19:12:10.715 (ipc)                 > registerWebEventHandlers
+19:12:11.015 (toolbar)             > win32.resize
+19:12:11.034 (splash)              > createSplash.load
+[SHIM] renderer inject: installed
+[SHIM] renderer inject: already
+19:12:11.111 (toolbar)             > win32.resize
+[SHIM] renderer inject: installed
+[SHIM] renderer inject: already
+19:12:11.384 (window)              > createWindow.onDeeplink.load: url==false
+19:12:11.384 (window)              > createWindow.onDeeplink.load: url== mainWindow=true loaded=https://auth.codetantra.com/a/d.jsp
+19:12:11.385 (window)              > createWindow.onDeeplink.closeSplash
+19:12:11.385 (window)              > splashclose
+19:12:11.385 (window)              > splashclosed
+19:12:11.385 (window)              > createWindow.onDeeplink.closedSplash
+19:12:11.385 (window)              > createWindow.onDeeplink.!!mainWindow
+19:12:11.399 (window)              > createWindow.onDeeplink.mainWindow: shown:true
+19:12:11.411 (toolbar)             > win32.resize
+[SHIM] renderer inject: installed
+[SHIM] renderer inject: already
+19:12:11.414 (toolbar)             > win32.resize
+19:12:16.396 (poweroff)            > handler.poweroff.messageBox.shown
+19:12:16.397 (events)              > deRegisterAndRegister.mw.der
+19:12:25.596 (toolbar)             > win32.resize
+19:12:25.611 (poweroff)            > handler.poweroff.messageBox.force
+19:12:25.611 (window)              > ejs
+19:12:25.611 (poweroff-flag)       > mpoffE: already=false
+19:12:26.612 (poweroff)            > handler.poweroff.messageBox.then.beforequit
+19:12:26.612 (kiosk:flag)          > KS q
+19:12:27.687 (iosk:ps)             > PS c0:0
+19:12:27.688 (iosk:mode)           > ksv - ws:1
+19:12:27.688 (kiosk:key)           > rre KK vt-1
+19:12:27.689 (kiosk:flag)          > KS s:0010
+19:12:27.689 (kiosk:flag)          > CdOne - deT ComP IoSk sT
+19:12:27.689 (kiosk:flag)          > KS l:0
+19:12:27.689 (window)              > createWindow.mainWindow.close
+19:12:27.689 (poweroff-flag)       > mpoffE: already=true
+19:12:27.690 (ipc)                 > unregisterWebEventHandlers
+19:12:27.690 (kiosk:flag)          > promm OdoNe
+19:12:27.690 (process-list)        > cleanupPsl.spawn
+19:12:27.690 (ps-list)             > ps rch=x64: true
+19:12:27.711 (main)                > will-quit
+19:12:27.711 (ipc)                 > unregisterWebEventHandlers
+19:12:27.712 (kiosk:flag)          > promm OdoNe
+19:12:27.712 (process-list)        > cleanupPsl.spawn
+19:12:27.713 (ps-list)             > ps rch=x64: true
+19:12:27.736 (process-list)        > TypeError: Cannot read properties of undefined (reading 'trim')
+    at D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:63093
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:208399
+    at async Rc (D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:208236)
+    at async BrowserWindow.<anonymous> (D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:216462)
+19:12:27.737 (kb.index)            > kb.destroy
+19:12:27.748 (process-list)        > TypeError: Cannot read properties of undefined (reading 'trim')
+    at D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:63093
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:208399
+    at async Rc (D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:208236)
+    at async EventEmitter.<anonymous> (D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:235597)
+19:12:27.749 (kb.index)            > kb.destroy

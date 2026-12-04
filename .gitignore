@@ -1,0 +1,19 @@
+# The app copy and its backups are build artifacts, not source.
+# They also contain files over GitHub's 100 MB hard limit.
+program_experiment/
+backup/
+build/
+
+# NEVER commit credentials. This holds the university login for the exam account.
+key/
+
+# Large media / captures
+*.asar
+*.asar.unpacked/
+*.exe
+*.orig
+*.disabled
+
+# Logs that just churn
+*_out.log
+cua_serve*.log

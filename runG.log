@@ -1,0 +1,72 @@
+
+Debugger listening on ws://127.0.0.1:9229/b89dab83-7060-495a-9ed7-d2d98d42f412
+For help, see: https://nodejs.org/en/docs/inspector
+20:26:47.202 (elv)           > C-P: D:\hermes\workspace\test2\program_experiment\codetantra-sea\CodeTantra-SEA.exe
+20:26:47.215 (version)             > appVersion: 5.1.2, arch: x64
+20:26:47.216 (main)                > App settings: {"allowScreenCapture":false,"allowAccessToOtherApps":false,"isWrittenExam":false,"pwd":false,"kioskMode":false}
+20:26:47.216 (protocol)            > initializeProto
+20:26:47.216 (protocol)            > setDefaultProtocolClient: true
+20:26:47.328 (bft)                 > bft:set: { allowBrowserFeatures: true }
+20:26:47.344 (dmh)                 > sdmrh
+20:26:47.351 (dmh)                 > dmrh setup complete
+20:26:47.352 (dl)                  > dl.setup
+20:26:47.356 (a11y)                > rassrt ssecca
+20:26:47.357 (main)                > ecange - ssecca
+20:26:47.357 (a11y)                > a11y changed: false
+20:26:47.362 (main)                > app.on.ready
+20:26:47.408 (jump-list)           > jump list registered
+20:26:47.408 (main)                > ISV
+20:26:47.409 (security-validator)  > ISV 1
+20:26:47.409 (security-validator)  > FDTD.start
+20:26:47.410 (protocol)            > setProtoWinLin.first.on-launch
+20:26:47.411 (protocol)            > ["D:\\hermes\\workspace\\test2\\program_experiment\\codetantra-sea\\CodeTantra-SEA.exe","--inspect=9229"]
+20:26:47.411 (window)              > createWindow.onDeeplink: url==
+20:26:47.416 (is-adm)              > err - suil
+20:26:47.417 (is-adm)              > sid
+20:26:48.173 (window)              > createWindow
+20:26:48.174 (splash)              > createSplash
+20:26:48.217 (events)              > deRegisterAndRegister.mw.der
+20:26:48.217 (events)              > deRegisterAndRegister.mw.r
+20:26:48.224 (toolbar)             > createToolBar
+20:26:48.227 (toolbar)             > createToolBar.load
+20:26:48.229 (toolbar)             > win32.resize
+20:26:48.230 (ipc)                 > registerWebEventHandlers
+20:26:48.403 (splash)              > createSplash.load
+20:26:48.477 (toolbar)             > win32.resize
+20:26:48.527 (toolbar)             > win32.resize
+20:26:48.670 (security-validator)  > FDTD(1)
+20:26:48.682 (security-validator)  > DEC 1
+20:26:48.683 (security-validator)  > BVM 1
+20:26:48.683 (security-validator)  > ISV vlm - 1
+20:26:48.684 (security-validator)  > SCV 1
+20:26:49.716 (window)              > createWindow.onDeeplink.load: url==false
+20:26:49.717 (window)              > createWindow.onDeeplink.load: url== mainWindow=true loaded=https://example.codetantra.com/login.jsp
+20:26:49.717 (window)              > createWindow.onDeeplink.closeSplash
+20:26:49.717 (window)              > splashclose
+20:26:49.718 (window)              > splashclosed
+20:26:49.718 (window)              > createWindow.onDeeplink.closedSplash
+20:26:49.718 (window)              > createWindow.onDeeplink.!!mainWindow
+20:26:49.732 (window)              > createWindow.onDeeplink.mainWindow: shown:true
+20:26:49.736 (version)             > appVersion: 5.1.2, arch: x64
+20:26:49.745 (toolbar)             > win32.resize
+20:26:49.746 (plat-inf)            > si
+20:26:49.803 (toolbar)             > win32.resize
+20:26:50.543 (plat-inf)            > os: {"platform":"Windows","distro":"Microsoft Windows 11 Home Single Language","release":"10.0.26300","codename":"26H2","kernel":"10.0.26300","arch":"x64","hostname":"Ar","fqdn":"AR","codepage":"437","logofile":"windows","serial":"00342-42890-68824-AAOEM","build":"26300","servicepack":"0.0","uefi":true,"hypervisor":true,"remoteSession":false}
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/b89dab83-7060-495a-9ed7-d2d98d42f412
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/b89dab83-7060-495a-9ed7-d2d98d42f412
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/b89dab83-7060-495a-9ed7-d2d98d42f412
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/b89dab83-7060-495a-9ed7-d2d98d42f412
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/b89dab83-7060-495a-9ed7-d2d98d42f412
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/b89dab83-7060-495a-9ed7-d2d98d42f412
+For help, see: https://nodejs.org/en/docs/inspector

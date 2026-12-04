@@ -1,0 +1,56 @@
+
+[20052:1128/191924.364:ERROR:electron\shell\common\node_bindings.cc:484] Most NODE_OPTIONs are not supported in packaged apps. See documentation for more details.
+[20052:1128/191924.364:ERROR:electron\shell\common\node_bindings.cc:484] Most NODE_OPTIONs are not supported in packaged apps. See documentation for more details.
+19:19:24.632 (elv)           > C-P: D:\hermes\workspace\test2\program_experiment\codetantra-sea\CodeTantra-SEA.exe
+19:19:24.644 (version)             > appVersion: 5.1.2, arch: x64
+19:19:24.644 (main)                > App settings: {"allowScreenCapture":false,"allowAccessToOtherApps":false,"isWrittenExam":false,"pwd":false,"kioskMode":false}
+19:19:24.645 (protocol)            > initializeProto
+19:19:24.645 (protocol)            > setDefaultProtocolClient: true
+19:19:24.751 (bft)                 > bft:set: { allowBrowserFeatures: true }
+19:19:24.765 (dmh)                 > sdmrh
+19:19:24.769 (dmh)                 > dmrh setup complete
+19:19:24.770 (dl)                  > dl.setup
+19:19:24.773 (a11y)                > rassrt ssecca
+19:19:24.774 (main)                > ecange - ssecca
+19:19:24.774 (a11y)                > a11y changed: false
+19:19:24.778 (main)                > app.on.ready
+19:19:24.875 (jump-list)           > jump list registered
+19:19:24.876 (main)                > ISV
+19:19:24.876 (security-validator)  > ISV 1
+19:19:24.877 (security-validator)  > FDTD.start
+19:19:24.878 (protocol)            > setProtoWinLin.first.on-launch
+19:19:24.878 (protocol)            > ["D:\\hermes\\workspace\\test2\\program_experiment\\codetantra-sea\\CodeTantra-SEA.exe"]
+19:19:24.879 (window)              > createWindow.onDeeplink: url==
+19:19:24.885 (is-adm)              > err - suil
+19:19:24.885 (is-adm)              > sid
+19:19:25.187 (security-validator)  > FDTD(1)
+19:19:25.199 (security-validator)  > DEC 1
+19:19:25.199 (security-validator)  > BVM 1
+19:19:25.199 (security-validator)  > ISV vlm - 1
+19:19:25.200 (security-validator)  > SCV 1
+19:19:25.335 (window)              > createWindow
+19:19:25.335 (splash)              > createSplash
+19:19:25.366 (events)              > deRegisterAndRegister.mw.der
+19:19:25.366 (events)              > deRegisterAndRegister.mw.r
+19:19:25.373 (toolbar)             > createToolBar
+19:19:25.376 (toolbar)             > createToolBar.load
+19:19:25.377 (toolbar)             > win32.resize
+19:19:25.378 (ipc)                 > registerWebEventHandlers
+19:19:25.643 (splash)              > createSplash.load
+19:19:25.694 (toolbar)             > win32.resize
+19:19:25.770 (toolbar)             > win32.resize
+19:19:26.087 (window)              > createWindow.onDeeplink.load: url==false
+19:19:26.087 (window)              > createWindow.onDeeplink.load: url== mainWindow=true loaded=https://example.codetantra.com/login.jsp
+19:19:26.088 (window)              > createWindow.onDeeplink.closeSplash
+19:19:26.088 (window)              > splashclose
+19:19:26.088 (window)              > splashclosed
+19:19:26.088 (window)              > createWindow.onDeeplink.closedSplash
+19:19:26.089 (window)              > createWindow.onDeeplink.!!mainWindow
+19:19:26.101 (window)              > createWindow.onDeeplink.mainWindow: shown:true
+19:19:26.105 (version)             > appVersion: 5.1.2, arch: x64
+19:19:26.113 (toolbar)             > win32.resize
+19:19:26.115 (plat-inf)            > si
+19:19:26.170 (toolbar)             > win32.resize
+19:19:26.830 (plat-inf)            > os: {"platform":"Windows","distro":"Microsoft Windows 11 Home Single Language","release":"10.0.26300","codename":"26H2","kernel":"10.0.26300","arch":"x64","hostname":"Ar","fqdn":"AR","codepage":"437","logofile":"windows","serial":"00342-42890-68824-AAOEM","build":"26300","servicepack":"0.0","uefi":true,"hypervisor":true,"remoteSession":false}
+[20052:1128/191944.431:ERROR:content\browser\network_service_instance_impl.cc:613] Network service crashed, restarting service.
+[20052:1128/191944.499:ERROR:content\browser\gpu\gpu_process_host.cc:999] GPU process exited unexpectedly: exit_code=143

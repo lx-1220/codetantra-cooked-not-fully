@@ -1,0 +1,94 @@
+
+Debugger listening on ws://127.0.0.1:9229/2198bcec-3fac-4bcc-87cc-4133de7b7ec0
+For help, see: https://nodejs.org/en/docs/inspector
+19:20:36.905 (elv)           > C-P: D:\hermes\workspace\test2\program_experiment\codetantra-sea\CodeTantra-SEA.exe
+19:20:36.917 (version)             > appVersion: 5.1.2, arch: x64
+19:20:36.918 (main)                > App settings: {"allowScreenCapture":false,"allowAccessToOtherApps":false,"isWrittenExam":false,"pwd":false,"kioskMode":false}
+19:20:36.918 (protocol)            > initializeProto
+19:20:36.918 (protocol)            > setDefaultProtocolClient: true
+19:20:37.023 (bft)                 > bft:set: { allowBrowserFeatures: true }
+19:20:37.045 (dmh)                 > sdmrh
+19:20:37.050 (dmh)                 > dmrh setup complete
+19:20:37.051 (dl)                  > dl.setup
+19:20:37.054 (a11y)                > rassrt ssecca
+19:20:37.055 (main)                > ecange - ssecca
+19:20:37.055 (a11y)                > a11y changed: false
+19:20:37.059 (main)                > app.on.ready
+19:20:37.094 (jump-list)           > jump list registered
+19:20:37.094 (main)                > ISV
+19:20:37.095 (security-validator)  > ISV 1
+19:20:37.095 (security-validator)  > FDTD.start
+19:20:37.096 (protocol)            > setProtoWinLin.first.on-launch
+19:20:37.097 (protocol)            > ["D:\\hermes\\workspace\\test2\\program_experiment\\codetantra-sea\\CodeTantra-SEA.exe","--inspect=9229"]
+19:20:37.097 (window)              > createWindow.onDeeplink: url==
+19:20:37.102 (is-adm)              > err - suil
+19:20:37.102 (is-adm)              > sid
+19:20:37.428 (security-validator)  > FDTD(1)
+19:20:37.439 (security-validator)  > DEC 1
+19:20:37.440 (security-validator)  > BVM 1
+19:20:37.440 (security-validator)  > ISV vlm - 1
+19:20:37.440 (security-validator)  > SCV 1
+19:20:37.606 (window)              > createWindow
+19:20:37.607 (splash)              > createSplash
+19:20:37.640 (events)              > deRegisterAndRegister.mw.der
+19:20:37.640 (events)              > deRegisterAndRegister.mw.r
+19:20:37.647 (toolbar)             > createToolBar
+19:20:37.649 (toolbar)             > createToolBar.load
+19:20:37.651 (toolbar)             > win32.resize
+19:20:37.651 (ipc)                 > registerWebEventHandlers
+19:20:37.931 (splash)              > createSplash.load
+19:20:38.011 (toolbar)             > win32.resize
+19:20:38.093 (toolbar)             > win32.resize
+19:20:38.362 (version)             > appVersion: 5.1.2, arch: x64
+19:20:38.363 (window)              > createWindow.onDeeplink.load: url==false
+19:20:38.363 (window)              > createWindow.onDeeplink.load: url== mainWindow=true loaded=https://example.codetantra.com/login.jsp
+19:20:38.363 (window)              > createWindow.onDeeplink.closeSplash
+19:20:38.364 (window)              > splashclose
+19:20:38.364 (window)              > splashclosed
+19:20:38.364 (window)              > createWindow.onDeeplink.closedSplash
+19:20:38.364 (window)              > createWindow.onDeeplink.!!mainWindow
+19:20:38.377 (window)              > createWindow.onDeeplink.mainWindow: shown:true
+19:20:38.389 (plat-inf)            > si
+19:20:38.439 (toolbar)             > win32.resize
+19:20:38.442 (toolbar)             > win32.resize
+19:20:39.091 (plat-inf)            > os: {"platform":"Windows","distro":"Microsoft Windows 11 Home Single Language","release":"10.0.26300","codename":"26H2","kernel":"10.0.26300","arch":"x64","hostname":"Ar","fqdn":"AR","codepage":"437","logofile":"windows","serial":"00342-42890-68824-AAOEM","build":"26300","servicepack":"0.0","uefi":true,"hypervisor":true,"remoteSession":false}
+19:20:55.631 (events)              > deRegisterAndRegister.mw.b
+19:20:55.632 (window)              > ejs
+19:20:55.632 (events)              > deRegisterAndRegister.mw.rw
+19:20:55.752 (events)              > deRegisterAndRegister.mw.restored
+19:20:55.753 (toolbar)             > win32.resize
+19:20:57.164 (events)              > deRegisterAndRegister.mw.b
+19:20:57.165 (window)              > ejs
+19:20:57.165 (events)              > deRegisterAndRegister.mw.rw
+19:20:57.281 (events)              > deRegisterAndRegister.mw.restored
+19:20:57.283 (toolbar)             > win32.resize
+19:21:03.024 (events)              > deRegisterAndRegister.mw.b
+19:21:03.024 (window)              > ejs
+19:21:03.025 (events)              > deRegisterAndRegister.mw.rw
+19:21:03.131 (events)              > deRegisterAndRegister.mw.restored
+19:21:03.132 (toolbar)             > win32.resize
+19:21:36.597 (events)              > deRegisterAndRegister.mw.b
+19:21:36.598 (window)              > ejs
+19:21:36.599 (events)              > deRegisterAndRegister.mw.rw
+19:21:36.612 (toolbar)             > win32.resize
+19:21:36.708 (events)              > deRegisterAndRegister.mw.restored
+19:21:37.995 (events)              > deRegisterAndRegister.mw.b
+19:21:37.996 (window)              > ejs
+19:21:37.996 (events)              > deRegisterAndRegister.mw.rw
+19:21:38.102 (events)              > deRegisterAndRegister.mw.restored
+19:21:38.104 (toolbar)             > win32.resize
+19:21:54.638 (events)              > deRegisterAndRegister.mw.b
+19:21:54.638 (window)              > ejs
+19:21:54.639 (events)              > deRegisterAndRegister.mw.rw
+19:21:54.652 (toolbar)             > win32.resize
+19:21:54.749 (events)              > deRegisterAndRegister.mw.restored
+19:21:56.006 (events)              > deRegisterAndRegister.mw.b
+19:21:56.007 (window)              > ejs
+19:21:56.007 (events)              > deRegisterAndRegister.mw.rw
+19:21:56.116 (events)              > deRegisterAndRegister.mw.restored
+19:21:56.120 (toolbar)             > win32.resize
+19:22:08.806 (events)              > deRegisterAndRegister.mw.b
+19:22:08.806 (window)              > ejs
+19:22:08.807 (events)              > deRegisterAndRegister.mw.rw
+19:22:08.821 (toolbar)             > win32.resize
+19:22:08.921 (events)              > deRegisterAndRegister.mw.restored

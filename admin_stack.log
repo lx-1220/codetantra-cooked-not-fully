@@ -1,0 +1,24 @@
+16:08:06 === admin stack starting pid=45848 ===
+16:08:06 elevated=True
+16:08:06 started strip_topmost.ps1
+16:08:06 started hermes_hotspot.ps1
+16:08:06 started companion_keeper.ps1
+16:08:07 started CodeTantra-SEA (elevated)
+16:08:10 companion show requested
+16:08:10 === admin stack done ===
+16:24:47 === admin stack starting pid=20052 ===
+16:24:47 elevated=True
+16:24:47 started strip_topmost.ps1
+16:24:47 started hermes_hotspot.ps1
+16:24:47 started companion_keeper.ps1
+16:24:48 started CodeTantra-SEA (elevated)
+16:24:51 companion show requested
+16:24:51 === admin stack done ===
+17:27:33 === admin stack starting pid=29804 ===
+17:27:33 elevated=True
+17:27:33 started strip_topmost.ps1
+17:27:33 started hermes_hotspot.ps1
+17:27:33 started companion_keeper.ps1
+17:27:34 started CodeTantra-SEA (elevated)
+17:27:37 companion show requested
+17:27:37 === admin stack done ===

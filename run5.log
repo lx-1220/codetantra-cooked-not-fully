@@ -1,0 +1,23 @@
+
+[SHIM] globalShortcut patched
+[SHIM] before-input-event patched
+[SHIM] renderer injection armed
+[SHIM] child_process patched
+[SHIM] shim loaded
+19:11:06.772 (elv)           > C-P: D:\hermes\workspace\test2\program_experiment\codetantra-sea\CodeTantra-SEA.exe
+19:11:06.784 (version)             > appVersion: 5.1.2, arch: x64
+19:11:06.785 (main)                > App settings: {"allowScreenCapture":false,"allowAccessToOtherApps":false,"isWrittenExam":false,"pwd":false,"kioskMode":false}
+19:11:06.785 (protocol)            > initializeProto
+19:11:06.785 (protocol)            > setDefaultProtocolClient: true
+19:11:06.842 (protocol)            > setProtoWinLin: quitting !singleinstancelock
+19:11:06.934 (bft)                 > bft:set: { allowBrowserFeatures: true }
+19:11:06.956 (dmh)                 > sdmrh
+19:11:06.961 (dmh)                 > dmrh setup complete
+19:11:06.961 (dl)                  > dl.setup
+19:11:06.966 (a11y)                > rassrt ssecca
+19:11:06.966 (main)                > ecange - ssecca
+19:11:06.966 (a11y)                > a11y changed: false
+19:11:06.970 (main)                > app.on.ready
+19:11:06.971 (main)                > app.on.ready: quitting !singleinstancelock
+19:11:06.974 (is-adm)              > err - suil
+19:11:06.974 (is-adm)              > sid

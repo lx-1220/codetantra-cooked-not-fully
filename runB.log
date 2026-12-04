@@ -1,0 +1,64 @@
+
+19:18:47.485 (elv)           > C-P: D:\hermes\workspace\test2\program_experiment\codetantra-sea\CodeTantra-SEA.exe
+19:18:47.497 (version)             > appVersion: 5.1.2, arch: x64
+19:18:47.497 (main)                > App settings: {"allowScreenCapture":false,"allowAccessToOtherApps":false,"isWrittenExam":false,"pwd":false,"kioskMode":false}
+19:18:47.497 (protocol)            > initializeProto
+19:18:47.498 (protocol)            > setDefaultProtocolClient: true
+19:18:47.594 (bft)                 > bft:set: { allowBrowserFeatures: true }
+19:18:47.618 (dmh)                 > sdmrh
+19:18:47.623 (dmh)                 > dmrh setup complete
+19:18:47.624 (dl)                  > dl.setup
+19:18:47.627 (a11y)                > rassrt ssecca
+19:18:47.628 (main)                > ecange - ssecca
+19:18:47.628 (a11y)                > a11y changed: false
+19:18:47.632 (main)                > app.on.ready
+19:18:47.668 (jump-list)           > jump list registered
+19:18:47.669 (main)                > ISV
+19:18:47.669 (security-validator)  > ISV 1
+19:18:47.669 (security-validator)  > FDTD.start
+19:18:47.671 (protocol)            > setProtoWinLin.first.on-launch
+19:18:47.671 (protocol)            > ["D:\\hermes\\workspace\\test2\\program_experiment\\codetantra-sea\\CodeTantra-SEA.exe"]
+19:18:47.672 (window)              > createWindow.onDeeplink: url==
+19:18:47.677 (is-adm)              > err - suil
+19:18:47.677 (is-adm)              > sid
+19:18:48.006 (security-validator)  > FDTD(1)
+19:18:48.017 (security-validator)  > DEC 1
+19:18:48.018 (security-validator)  > BVM 1
+19:18:48.018 (security-validator)  > ISV vlm - 1
+19:18:48.018 (security-validator)  > SCV 1
+19:18:48.160 (window)              > createWindow
+19:18:48.160 (splash)              > createSplash
+19:18:48.193 (events)              > deRegisterAndRegister.mw.der
+19:18:48.194 (events)              > deRegisterAndRegister.mw.r
+19:18:48.200 (toolbar)             > createToolBar
+19:18:48.203 (toolbar)             > createToolBar.load
+19:18:48.204 (toolbar)             > win32.resize
+19:18:48.205 (ipc)                 > registerWebEventHandlers
+19:18:48.490 (splash)              > createSplash.load
+19:18:48.595 (toolbar)             > win32.resize
+19:18:48.682 (toolbar)             > win32.resize
+19:18:48.910 (version)             > appVersion: 5.1.2, arch: x64
+19:18:48.911 (window)              > createWindow.onDeeplink.load: url==false
+19:18:48.912 (window)              > createWindow.onDeeplink.load: url== mainWindow=true loaded=https://example.codetantra.com/login.jsp
+19:18:48.912 (window)              > createWindow.onDeeplink.closeSplash
+19:18:48.912 (window)              > splashclose
+19:18:48.912 (window)              > splashclosed
+19:18:48.912 (window)              > createWindow.onDeeplink.closedSplash
+19:18:48.913 (window)              > createWindow.onDeeplink.!!mainWindow
+19:18:48.924 (window)              > createWindow.onDeeplink.mainWindow: shown:true
+19:18:48.935 (plat-inf)            > si
+19:18:48.996 (toolbar)             > win32.resize
+19:18:49.000 (toolbar)             > win32.resize
+19:18:49.692 (plat-inf)            > os: {"platform":"Windows","distro":"Microsoft Windows 11 Home Single Language","release":"10.0.26300","codename":"26H2","kernel":"10.0.26300","arch":"x64","hostname":"Ar","fqdn":"AR","codepage":"437","logofile":"windows","serial":"00342-42890-68824-AAOEM","build":"26300","servicepack":"0.0","uefi":true,"hypervisor":true,"remoteSession":false}
+19:19:05.694 (events)              > deRegisterAndRegister.mw.b
+19:19:05.694 (window)              > ejs
+19:19:05.695 (events)              > deRegisterAndRegister.mw.rw
+19:19:05.713 (toolbar)             > win32.resize
+19:19:05.803 (events)              > deRegisterAndRegister.mw.restored
+19:19:06.979 (events)              > deRegisterAndRegister.mw.b
+19:19:06.979 (window)              > ejs
+19:19:06.980 (events)              > deRegisterAndRegister.mw.rw
+19:19:07.093 (events)              > deRegisterAndRegister.mw.restored
+19:19:07.096 (toolbar)             > win32.resize
+[37984:1128/191912.254:ERROR:content\browser\network_service_instance_impl.cc:613] Network service crashed, restarting service.
+[37984:1128/191912.311:ERROR:content\browser\gpu\gpu_process_host.cc:999] GPU process exited unexpectedly: exit_code=143

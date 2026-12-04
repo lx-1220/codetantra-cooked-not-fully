@@ -1,0 +1,123 @@
+
+19:13:38.440 (elv)           > C-P: C:\Users\user\AppData\Local\Programs\codetantra-sea\CodeTantra-SEA.exe
+19:13:38.453 (version)             > appVersion: 5.1.2, arch: x64
+19:13:38.454 (main)                > App settings: {"allowScreenCapture":false,"allowAccessToOtherApps":false,"isWrittenExam":false,"pwd":false,"kioskMode":false}
+19:13:38.454 (protocol)            > initializeProto
+19:13:38.454 (protocol)            > setDefaultProtocolClient: false
+19:13:38.559 (bft)                 > bft:set: { allowBrowserFeatures: true }
+19:13:38.568 (dmh)                 > sdmrh
+19:13:38.573 (dmh)                 > dmrh setup complete
+19:13:38.574 (dl)                  > dl.setup
+19:13:38.578 (a11y)                > rassrt ssecca
+19:13:38.579 (main)                > ecange - ssecca
+19:13:38.579 (a11y)                > a11y changed: false
+19:13:38.583 (main)                > app.on.ready
+19:13:38.633 (jump-list)           > jump list registered
+19:13:38.633 (main)                > ISV
+19:13:38.634 (security-validator)  > ISV 1
+19:13:38.634 (security-validator)  > FDTD.start
+19:13:38.638 (protocol)            > setProtoWinLin.first.on-launch
+19:13:38.638 (protocol)            > ["C:\\Users\\user\\AppData\\Local\\Programs\\codetantra-sea\\CodeTantra-SEA.exe"]
+19:13:38.638 (window)              > createWindow.onDeeplink: url==
+19:13:38.645 (is-adm)              > err - suil
+19:13:38.645 (is-adm)              > sid
+19:13:38.944 (security-validator)  > FDTD(1)
+19:13:38.958 (security-validator)  > DEC 1
+19:13:38.959 (security-validator)  > BVM 1
+19:13:38.959 (security-validator)  > ISV vlm - 1
+19:13:38.959 (security-validator)  > SCV 1
+19:13:39.175 (window)              > createWindow
+19:13:39.175 (splash)              > createSplash
+19:13:39.302 (events)              > deRegisterAndRegister.mw.der
+19:13:39.303 (events)              > deRegisterAndRegister.mw.r
+19:13:39.309 (toolbar)             > createToolBar
+19:13:39.312 (toolbar)             > createToolBar.load
+19:13:39.313 (toolbar)             > win32.resize
+19:13:39.314 (ipc)                 > registerWebEventHandlers
+19:13:39.641 (splash)              > createSplash.load
+19:13:39.735 (toolbar)             > win32.resize
+19:13:39.845 (toolbar)             > win32.resize
+19:13:40.244 (window)              > createWindow.onDeeplink.load: url==false
+19:13:40.244 (window)              > createWindow.onDeeplink.load: url== mainWindow=true loaded=https://example.codetantra.com/login.jsp
+19:13:40.245 (window)              > createWindow.onDeeplink.closeSplash
+19:13:40.246 (window)              > splashclose
+19:13:40.246 (window)              > splashclosed
+19:13:40.246 (window)              > createWindow.onDeeplink.closedSplash
+19:13:40.246 (window)              > createWindow.onDeeplink.!!mainWindow
+19:13:40.259 (window)              > createWindow.onDeeplink.mainWindow: shown:true
+19:13:40.261 (version)             > appVersion: 5.1.2, arch: x64
+19:13:40.274 (toolbar)             > win32.resize
+19:13:40.275 (plat-inf)            > si
+19:13:40.379 (toolbar)             > win32.resize
+19:13:41.257 (plat-inf)            > os: {"platform":"Windows","distro":"Microsoft Windows 11 Home Single Language","release":"10.0.26300","codename":"26H2","kernel":"10.0.26300","arch":"x64","hostname":"Ar","fqdn":"AR","codepage":"437","logofile":"windows","serial":"00342-42890-68824-AAOEM","build":"26300","servicepack":"0.0","uefi":true,"hypervisor":true,"remoteSession":false}
+19:13:45.753 (events)              > deRegisterAndRegister.mw.b
+19:13:45.753 (window)              > ejs
+19:13:45.754 (events)              > deRegisterAndRegister.mw.rw
+19:13:45.865 (events)              > deRegisterAndRegister.mw.restored
+19:13:45.867 (toolbar)             > win32.resize
+19:13:47.084 (events)              > deRegisterAndRegister.mw.b
+19:13:47.085 (window)              > ejs
+19:13:47.085 (events)              > deRegisterAndRegister.mw.rw
+19:13:47.205 (events)              > deRegisterAndRegister.mw.restored
+19:13:47.207 (toolbar)             > win32.resize
+19:13:50.269 (events)              > deRegisterAndRegister.mw.b
+19:13:50.270 (window)              > ejs
+19:13:50.270 (events)              > deRegisterAndRegister.mw.rw
+19:13:50.381 (events)              > deRegisterAndRegister.mw.restored
+19:13:50.383 (toolbar)             > win32.resize
+19:13:52.177 (events)              > deRegisterAndRegister.mw.b
+19:13:52.178 (window)              > ejs
+19:13:52.178 (events)              > deRegisterAndRegister.mw.rw
+19:13:52.297 (events)              > deRegisterAndRegister.mw.restored
+19:13:52.299 (toolbar)             > win32.resize
+19:13:53.693 (events)              > deRegisterAndRegister.mw.b
+19:13:53.694 (window)              > ejs
+19:13:53.694 (events)              > deRegisterAndRegister.mw.rw
+19:13:53.804 (events)              > deRegisterAndRegister.mw.restored
+19:13:53.806 (toolbar)             > win32.resize
+19:13:58.983 (events)              > deRegisterAndRegister.mw.b
+19:13:58.984 (window)              > ejs
+19:13:58.985 (events)              > deRegisterAndRegister.mw.rw
+19:13:59.102 (events)              > deRegisterAndRegister.mw.restored
+19:13:59.105 (toolbar)             > win32.resize
+19:14:05.640 (events)              > deRegisterAndRegister.mw.b
+19:14:05.641 (window)              > ejs
+19:14:05.641 (events)              > deRegisterAndRegister.mw.rw
+19:14:05.749 (events)              > deRegisterAndRegister.mw.restored
+19:14:05.751 (toolbar)             > win32.resize
+19:14:07.338 (events)              > deRegisterAndRegister.mw.b
+19:14:07.339 (window)              > ejs
+19:14:07.340 (events)              > deRegisterAndRegister.mw.rw
+19:14:07.456 (events)              > deRegisterAndRegister.mw.restored
+19:14:07.459 (toolbar)             > win32.resize
+19:14:12.770 (poweroff)            > handler.poweroff.messageBox.shown
+19:14:12.771 (events)              > deRegisterAndRegister.mw.der
+19:14:14.756 (toolbar)             > win32.resize
+19:14:14.770 (poweroff)            > handler.poweroff.messageBox.confirm
+19:14:14.771 (window)              > ejs
+19:14:14.771 (poweroff-flag)       > mpoffE: already=false
+19:14:15.779 (poweroff)            > handler.poweroff.messageBox.then.beforequit
+19:14:15.780 (kiosk:flag)          > KS q
+19:14:16.751 (iosk:ps)             > PS c0:0
+19:14:16.752 (iosk:mode)           > ksv - ws:1
+19:14:16.752 (kiosk:key)           > rre KK vt-1
+19:14:16.753 (kiosk:flag)          > KS s:0010
+19:14:16.753 (kiosk:flag)          > CdOne - deT ComP IoSk sT
+19:14:16.753 (kiosk:flag)          > KS l:0
+19:14:16.753 (window)              > createWindow.mainWindow.close
+19:14:16.753 (poweroff-flag)       > mpoffE: already=true
+19:14:16.754 (ipc)                 > unregisterWebEventHandlers
+19:14:16.754 (kiosk:flag)          > promm OdoNe
+19:14:16.754 (process-list)        > cleanupPsl.spawn
+19:14:16.754 (ps-list)             > ps rch=x64: true
+19:14:16.774 (main)                > will-quit
+19:14:16.775 (ipc)                 > unregisterWebEventHandlers
+19:14:16.775 (kiosk:flag)          > promm OdoNe
+19:14:16.776 (process-list)        > cleanupPsl.spawn
+19:14:16.776 (ps-list)             > ps rch=x64: true
+19:14:16.789 (process-list)        > cleanupPsl.spawn:gotpls: [{"pid":12476,"ppid":12396,"name":"explorer.exe"}]
+19:14:16.790 (process-list)        > cleanupPsl.spawn:!findex
+19:14:16.790 (kb.index)            > kb.destroy
+19:14:16.807 (process-list)        > cleanupPsl.spawn:gotpls: [{"pid":12476,"ppid":12396,"name":"explorer.exe"}]
+19:14:16.807 (process-list)        > cleanupPsl.spawn:!findex
+19:14:16.808 (kb.index)            > kb.destroy

@@ -1,0 +1,54 @@
+
+Debugger listening on ws://127.0.0.1:9229/94bbbb62-3e28-4065-9e05-d8abc98faada
+For help, see: https://nodejs.org/en/docs/inspector
+20:17:25.594 (elv)           > C-P: D:\hermes\workspace\test2\program_experiment\codetantra-sea\CodeTantra-SEA.exe
+20:17:25.611 (version)             > appVersion: 5.1.2, arch: x64
+20:17:25.612 (main)                > App settings: {"allowScreenCapture":false,"allowAccessToOtherApps":false,"isWrittenExam":false,"pwd":false,"kioskMode":false}
+20:17:25.613 (protocol)            > initializeProto
+20:17:25.613 (protocol)            > setDefaultProtocolClient: true
+20:17:25.756 (bft)                 > bft:set: { allowBrowserFeatures: true }
+20:17:25.767 (dmh)                 > sdmrh
+20:17:25.793 (dmh)                 > dmrh setup complete
+20:17:25.793 (dl)                  > dl.setup
+20:17:25.797 (a11y)                > rassrt ssecca
+20:17:25.797 (main)                > ecange - ssecca
+20:17:25.798 (a11y)                > a11y changed: false
+20:17:25.801 (main)                > app.on.ready
+20:17:25.837 (jump-list)           > jump list registered
+20:17:25.837 (main)                > ISV
+20:17:25.837 (security-validator)  > ISV 1
+20:17:25.838 (security-validator)  > FDTD.start
+20:17:25.841 (protocol)            > setProtoWinLin.first.on-launch
+20:17:25.841 (protocol)            > ["D:\\hermes\\workspace\\test2\\program_experiment\\codetantra-sea\\CodeTantra-SEA.exe","--inspect=9229"]
+20:17:25.842 (window)              > createWindow.onDeeplink: url==
+20:17:25.847 (is-adm)              > err - suil
+20:17:25.848 (is-adm)              > sid
+20:17:26.239 (security-validator)  > FDTD(1)
+20:17:26.251 (security-validator)  > DEC 1
+20:17:26.251 (security-validator)  > BVM 1
+20:17:26.252 (security-validator)  > ISV vlm - 1
+20:17:26.252 (security-validator)  > SCV 1
+20:17:26.453 (window)              > createWindow
+20:17:26.453 (splash)              > createSplash
+20:17:26.518 (events)              > deRegisterAndRegister.mw.der
+20:17:26.518 (events)              > deRegisterAndRegister.mw.r
+20:17:26.525 (toolbar)             > createToolBar
+20:17:26.527 (toolbar)             > createToolBar.load
+20:17:26.529 (toolbar)             > win32.resize
+20:17:26.530 (ipc)                 > registerWebEventHandlers
+20:17:26.805 (splash)              > createSplash.load
+20:17:26.896 (toolbar)             > win32.resize
+20:17:26.987 (toolbar)             > win32.resize
+20:17:27.410 (window)              > createWindow.onDeeplink.load: url==false
+20:17:27.411 (window)              > createWindow.onDeeplink.load: url== mainWindow=true loaded=https://example.codetantra.com/login.jsp
+20:17:27.411 (window)              > createWindow.onDeeplink.closeSplash
+20:17:27.411 (window)              > splashclose
+20:17:27.411 (window)              > splashclosed
+20:17:27.411 (window)              > createWindow.onDeeplink.closedSplash
+20:17:27.412 (window)              > createWindow.onDeeplink.!!mainWindow
+20:17:27.425 (window)              > createWindow.onDeeplink.mainWindow: shown:true
+20:17:27.427 (version)             > appVersion: 5.1.2, arch: x64
+20:17:27.440 (toolbar)             > win32.resize
+20:17:27.442 (plat-inf)            > si
+20:17:27.506 (toolbar)             > win32.resize
+20:17:28.340 (plat-inf)            > os: {"platform":"Windows","distro":"Microsoft Windows 11 Home Single Language","release":"10.0.26300","codename":"26H2","kernel":"10.0.26300","arch":"x64","hostname":"Ar","fqdn":"AR","codepage":"437","logofile":"windows","serial":"00342-42890-68824-AAOEM","build":"26300","servicepack":"0.0","uefi":true,"hypervisor":true,"remoteSession":false}

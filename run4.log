@@ -1,0 +1,48 @@
+
+[SHIM] globalShortcut patched
+[SHIM] before-input-event patched
+[SHIM] renderer injection armed
+[SHIM] child_process patched
+[SHIM] shim loaded
+19:09:52.866 (elv)           > C-P: D:\hermes\workspace\test2\program_experiment\codetantra-sea\CodeTantra-SEA.exe
+19:09:52.878 (version)             > appVersion: 5.1.2, arch: x64
+19:09:52.879 (main)                > App settings: {"allowScreenCapture":false,"allowAccessToOtherApps":false,"isWrittenExam":false,"pwd":false,"kioskMode":false}
+19:09:52.879 (protocol)            > initializeProto
+19:09:52.879 (protocol)            > setDefaultProtocolClient: false
+19:09:52.976 (bft)                 > bft:set: { allowBrowserFeatures: true }
+19:09:52.987 (dmh)                 > sdmrh
+19:09:52.995 (dmh)                 > dmrh setup complete
+19:09:52.996 (dl)                  > dl.setup
+19:09:52.999 (a11y)                > rassrt ssecca
+19:09:53.000 (main)                > ecange - ssecca
+19:09:53.000 (a11y)                > a11y changed: false
+19:09:53.004 (main)                > app.on.ready
+19:09:53.048 (jump-list)           > jump list registered
+19:09:53.048 (main)                > ISV
+19:09:53.048 (security-validator)  > ISV 1
+19:09:53.049 (security-validator)  > FDTD.start
+19:09:53.051 (protocol)            > setProtoWinLin.first.on-launch
+19:09:53.051 (protocol)            > ["D:\\hermes\\workspace\\test2\\program_experiment\\codetantra-sea\\CodeTantra-SEA.exe"]
+19:09:53.051 (window)              > createWindow.onDeeplink: url==
+19:09:53.056 (is-adm)              > err - suil
+19:09:53.057 (is-adm)              > sid
+19:09:53.333 (main)                > unhandledRejection: Error: ENOENT: no such file or directory, scandir 'D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app.unpacked'
+    at Object.readdirSync (node:original-fs:1590:26)
+    at ia (D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:73866)
+    at D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:74452
+    at ca (D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:74522)
+    at qc (D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app\out\main\index.jsc:1:217058)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+19:09:53.334 (main)                > rre - bef-win-ld An unhandled rejection occured. ENOENT: no such file or directory, scandir 'D:\hermes\workspace\test2\program_experiment\codetantra-sea\resources\app.unpacked'
+19:11:06.787 (protocol)            > setProtoWinLin.second-instance: ["D:\\hermes\\workspace\\test2\\program_experiment\\codetantra-sea\\CodeTantra-SEA.exe","--allow-file-access-from-files","--disable-features=UiaProvider","--disable-renderer-accessibility","--source-app-id"]
+19:11:06.787 (window)              > createWindow
+19:11:06.788 (splash)              > createSplash
+19:11:06.826 (events)              > deRegisterAndRegister.mw.der
+19:11:06.827 (events)              > deRegisterAndRegister.mw.r
+19:11:06.837 (toolbar)             > createToolBar
+19:11:06.839 (toolbar)             > createToolBar.load
+19:11:06.841 (toolbar)             > win32.resize
+19:11:06.841 (ipc)                 > registerWebEventHandlers
+19:11:06.842 (protocol)            > setProtoWinLin.second-instance.after-launch
+19:11:06.971 (protocol)            > setProtoWinLin.second-instance: ["D:\\hermes\\workspace\\test2\\program_experiment\\codetantra-sea\\CodeTantra-SEA.exe","--allow-file-access-from-files","--disable-features=UiaProvider","--disable-renderer-accessibility","--source-app-id"]
+19:11:06.971 (protocol)            > setProtoWinLin.second-instance.after-launch
