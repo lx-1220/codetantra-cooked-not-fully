@@ -111,13 +111,18 @@ through before that. The screenshots below are the client-side flags (`[KS]`, `[
 
 **[▶ Listen now — full player with seek, volume, ±10 s and speed](https://codetantra-victim-audio.vercel.app/)**
 
-Hosted on Vercel, plays straight in the browser, no login needed.
+Two hosted copies, no login needed:
 
-Also here: [`player.html`](player.html) (open locally) · [the MP3](assets/victam_of_university.mp3)
+| Host | URL |
+| --- | --- |
+| Vercel | <https://codetantra-victim-audio.vercel.app/> |
+| GitHub Pages | <https://lx-1220.github.io/codetantra-cooked-not-fully/player.html> |
 
-<sub>GitHub never plays audio — its file page only offers View raw / Download, on private and
-public repos alike, and it strips `<audio>` tags from markdown. That is why the player is
-hosted separately.</sub>
+Also: [`player.html`](player.html) (open locally) · [the MP3](assets/victam_of_university.mp3)
+
+<sub>GitHub never plays audio on its own — its file page only offers View raw / Download, on private
+and public repos alike, and it strips `<audio>` tags from markdown. That is why the player is
+hosted on Pages and Vercel instead.</sub>
 
 Not a fancy hack — just a student who sat in that hall and watched the whole thing fall
 apart. Playing it tells you more about why anyone would bother breaking this exam than any
