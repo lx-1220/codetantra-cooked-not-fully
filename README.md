@@ -109,17 +109,15 @@ through before that. The screenshots below are the client-side flags (`[KS]`, `[
 
 ### ▶️ Play the audio
 
-GitHub does not play audio — the file page only offers **View raw / Download**, and on a
-private repo raw forces a download. So:
+**[▶ Listen now — full player with seek, volume, ±10 s and speed](https://codetantra-victim-audio.vercel.app/)**
 
-- **Full player with controls** (seek, volume, ±10 s, speed): open
-  **[`player.html`](player.html)** locally — double-click it in the repo folder, it opens in
-  your browser and plays.
-- **Just the file:** [download the MP3](assets/victam_of_university.mp3) and open it in any player.
+Hosted on Vercel, plays straight in the browser, no login needed.
 
-<sub>Verified: GitHub emits no `<audio>` element for audio files, on private or public repos, and
-strips `<audio>` / `<video>` tags out of markdown. A hosted in-browser player needs GitHub Pages,
-which requires a public repo.</sub>
+Also here: [`player.html`](player.html) (open locally) · [the MP3](assets/victam_of_university.mp3)
+
+<sub>GitHub never plays audio — its file page only offers View raw / Download, on private and
+public repos alike, and it strips `<audio>` tags from markdown. That is why the player is
+hosted separately.</sub>
 
 Not a fancy hack — just a student who sat in that hall and watched the whole thing fall
 apart. Playing it tells you more about why anyone would bother breaking this exam than any
