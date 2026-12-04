@@ -109,14 +109,17 @@ through before that. The screenshots below are the client-side flags (`[KS]`, `[
 
 ### ▶️ Play the audio
 
-**[▶ Open the MP3 — plays in GitHub's own player](assets/victam_of_university.mp3)**
+GitHub does not play audio — the file page only offers **View raw / Download**, and on a
+private repo raw forces a download. So:
 
-For full controls (seek bar, volume, ±10 s, speed): open **[`player.html`](player.html)** locally —
-double-click it in the repo folder and it plays in your browser with real controls.
+- **Full player with controls** (seek, volume, ±10 s, speed): open
+  **[`player.html`](player.html)** locally — double-click it in the repo folder, it opens in
+  your browser and plays.
+- **Just the file:** [download the MP3](assets/victam_of_university.mp3) and open it in any player.
 
-<sub>GitHub strips `<audio>` / `<video>` tags out of markdown, so an inline player inside this
-README is not possible. The hosted player runs on GitHub Pages, which needs a public repo — so it
-is off while this repo stays private.</sub>
+<sub>Verified: GitHub emits no `<audio>` element for audio files, on private or public repos, and
+strips `<audio>` / `<video>` tags out of markdown. A hosted in-browser player needs GitHub Pages,
+which requires a public repo.</sub>
 
 Not a fancy hack — just a student who sat in that hall and watched the whole thing fall
 apart. Playing it tells you more about why anyone would bother breaking this exam than any
